@@ -1,0 +1,1 @@
+{"description":"Live crypto paper-trading bot for predicted-crypto-week-02 on predicted.gg (MPPM gamma=10).","engines":{"node":">=22"},"name":"senja-crypto-desk","private":true,"scripts":{"bind":"node bot/bind.mjs","bot":"node bot/bot.mjs","dry-run":"DRY_RUN=1 node bot/bot.mjs","test":"node --test test/strategy.test.mjs"},"type":"module","version":"1.0.0"}
